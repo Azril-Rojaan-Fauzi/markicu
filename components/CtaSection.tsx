@@ -44,6 +44,31 @@ export default function CtaSection() {
             <span>Respon Cepat: Senin - Sabtu (09:00 - 20:00 WIB)</span>
           </div>
         </div>
+
+        {/* Newsletter / Brevo Form */}
+        <div className="mt-14 pt-12 border-t border-zinc-800/80">
+          <span className="block text-[11px] font-mono uppercase tracking-widest text-zinc-500 mb-4">
+            INFO PROMO &amp; PENDAFTARAN
+          </span>
+          <div className="mx-auto max-w-[572px] rounded-2xl border border-zinc-800 bg-[#121214] p-4 shadow-2xl">
+            <iframe
+              width="540"
+              height="305"
+              src="https://efeb2981.sibforms.com/v2/serve/MUIFAGPelmaxUxk0jaAeQcOBoJiDUHYi5JDvRXMgGG88CQB6wUB9PwnkK1darSoKWgpPLD4VVO_jc-U8NRkpmeiZ_c6CJuwbl2abMyMjvGw6nnQCOuKZT4drPsmE8sXaTzpopL8hdcfmlsxMnO2HMtK9ggzQBPICijDLlJIPHGAqjBYMzoBKLydNZ5hD6QSgWyohWElcF1NsPrDFiQ=="
+              frameBorder={0}
+              scrolling="auto"
+              allowFullScreen
+              title="Form Pendaftaran Markicu"
+              style={{
+                display: "block",
+                marginLeft: "auto",
+                marginRight: "auto",
+                maxWidth: "100%",
+              }}
+              className="rounded-xl"
+            />
+          </div>
+        </div>
       </div>
     </section>
   );
