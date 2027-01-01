@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
-import GoogleAnalytics from "@/components/gtag";
+import Script from "next/script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -49,8 +49,19 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EDEDED] selection:bg-[#3B82F6] selection:text-white">
-        <GoogleAnalytics />
         {children}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-P3WD14MXZ2"
+          strategy="afterInteractive"
+        />
+        <Script id="ga4-init" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-P3WD14MXZ2');
+          `}
+        </Script>
       </body>
     </html>
   );
