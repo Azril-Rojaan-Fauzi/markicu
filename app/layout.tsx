@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 
+const GA_ID = "G-L63BJN865N";
+
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
@@ -51,15 +53,15 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-[#0A0A0A] text-[#EDEDED] selection:bg-[#3B82F6] selection:text-white">
         {children}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-P3WD14MXZ2"
+          src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
           strategy="afterInteractive"
         />
-        <Script id="ga4-init" strategy="afterInteractive">
+        <Script id="ga4-config" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-P3WD14MXZ2');
+            gtag('config', '${GA_ID}');
           `}
         </Script>
       </body>
